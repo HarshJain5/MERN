@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sampark — Contact Book</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>Sampark</strong>
+        <small>Contact Book</small>
+      </span>
+    </div>
+    <div class="topbar-right">
+      <span class="api-status"><span class="dot" id="apiDot"></span><span id="apiText">Connecting…</span></span>
+      <button class="btn btn-primary" id="addBtn" type="button">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        Add contact
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="searchInput" placeholder="Search by name or phone…" autocomplete="off" />
+      </label>
+      <div class="chips" role="group" aria-label="Filter by location">
+        <button class="chip is-active" data-loc="" type="button">All</button>
+        <button class="chip" data-loc="mobile" type="button">Mobile</button>
+        <button class="chip" data-loc="sim" type="button">SIM</button>
+        <button class="chip" data-loc="email" type="button">Email</button>
+      </div>
+    </div>
+
+    <p class="stats" id="statsLine">Loading contacts…</p>
+
+    <p class="loading" id="loadingRow" hidden>Loading…</p>
+    <div class="grid" id="grid"></div>
+
+    <div class="empty" id="emptyState" hidden>
+      <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+      <h2 id="emptyTitle">No contacts yet</h2>
+      <p id="emptyText">Save your first contact and it will show up here.</p>
+      <button class="btn btn-primary" id="emptyAddBtn" type="button">Add contact</button>
+    </div>
+  </main>
+
+  <div class="overlay" id="formOverlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+      <div class="modal-head">
+        <h2 id="formTitle">Add contact</h2>
+        <button class="icon-btn" id="formClose" type="button" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <form id="contactForm" novalidate>
+        <div class="row2">
+          <label>First name
+            <input name="fname" id="fFname" placeholder="e.g. Aarav" maxlength="40" />
+          </label>
+          <label>Last name
+            <input name="lname" id="fLname" placeholder="e.g. Sharma" maxlength="40" />
+          </label>
+        </div>
+        <label>Phone number
+          <input name="phno" id="fPhno" inputmode="numeric" placeholder="10-digit, starts with 6–9" maxlength="10" />
+        </label>
+        <label>Saved in
+          <select name="loc" id="fLoc">
+            <option value="mobile">Mobile</option>
+            <option value="sim">SIM</option>
+            <option value="email">Email</option>
+          </select>
+        </label>
+        <p class="form-error" id="formError" hidden></p>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" id="formCancel" type="button">Cancel</button>
+          <button class="btn btn-primary" id="formSave" type="submit">Save contact</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="overlay" id="detailOverlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="detailName">
+      <div class="modal-head">
+        <h2 id="detailName">Contact</h2>
+        <button class="icon-btn" id="detailClose" type="button" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <dl class="detail" id="detailBody"></dl>
+      <div class="modal-actions">
+        <button class="btn btn-danger-ghost" id="detailDelete" type="button">Delete</button>
+        <span class="spacer"></span>
+        <button class="btn btn-ghost" id="detailEdit" type="button">Edit</button>
+        <a class="btn btn-primary" id="detailCall" href="#">Call</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <footer class="foot">
+    <p>Backend API: <code id="apiBaseLabel"></code> — backend chal raha hona chahiye (<code>npm start</code> in <code>backend/</code>).</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

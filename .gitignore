@@ -1,0 +1,30 @@
+# Empty tool/placeholder dirs - not part of the project
+.agents/
+.aws/
+.cursor/
+.eden/
+.hg/
+.husky/
+.muse/
+.sl/
+.vscode/
+.npm-cache/
+.claude
+.envrc
+.gemini
+.mcp.json
+
+# Node
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+!.env.example
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
