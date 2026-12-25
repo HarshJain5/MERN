@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log in — ConnectNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <aside class="auth-side">
+      <a class="brand" href="landing.html" aria-label="ConnectNest home">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="8" fill="#ffffff"/>
+          <path d="M9 17.5 16 11l7 6.5" stroke="#17342b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M11.5 16.5v6h9v-6" stroke="#bc5b33" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">ConnectNest</span>
+      </a>
+      <div>
+        <h2>Welcome back to your community.</h2>
+        <p>One login for bills, complaints and announcements — pick your role and you're two fields away.</p>
+        <ul class="side-points">
+          <li><span class="tick">✓</span> Admins sign in with their community code.</li>
+          <li><span class="tick">✓</span> Residents use the email their admin registered.</li>
+          <li><span class="tick">✓</span> Bills, complaints and notices load right after login.</li>
+        </ul>
+      </div>
+      <div class="side-foot">Static demo — forms don't submit anywhere yet.</div>
+    </aside>
+    <main class="auth-main">
+      <div class="auth-card">
+        <h1>Log in</h1>
+        <p class="auth-sub">Choose your role, then enter your credentials.</p>
+        <nav class="role-tabs" aria-label="Login role">
+          <a href="login.html" class="active">Admin</a>
+          <a href="login.html">Resident</a>
+          <a href="login.html">Super admin</a>
+        </nav>
+        <form action="#" method="post" onsubmit="return false;">
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="code">Community code <span style="font-weight:400;color:var(--muted)">(admins)</span></label>
+            <input id="code" name="code" type="text" placeholder="e.g. GRNVIEW-42" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="••••••••" autocomplete="current-password" required />
+          </div>
+          <div class="form-meta">
+            <label class="remember"><input type="checkbox" checked /> Keep me signed in</label>
+            <a class="link-quiet" href="#">Forgot password?</a>
+          </div>
+          <button class="btn btn-solid btn-block" type="submit">Log in</button>
+        </form>
+        <p class="auth-switch">New community? <a class="link-quiet" href="signup.html">Register here</a> &middot; <a class="link-quiet" href="landing.html">Back home</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

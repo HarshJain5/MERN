@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register your community — ConnectNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <aside class="auth-side">
+      <a class="brand" href="landing.html" aria-label="ConnectNest home">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="8" fill="#ffffff"/>
+          <path d="M9 17.5 16 11l7 6.5" stroke="#17342b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M11.5 16.5v6h9v-6" stroke="#bc5b33" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">ConnectNest</span>
+      </a>
+      <div>
+        <h2>Put your society on ConnectNest.</h2>
+        <p>Register as a community admin. Approval is quick — then you can add residents and raise your first bill.</p>
+        <ul class="side-points">
+          <li><span class="tick">✓</span> Verify your email to start registration.</li>
+          <li><span class="tick">✓</span> Super admin reviews and approves your community.</li>
+          <li><span class="tick">✓</span> You get a community code for admin logins.</li>
+        </ul>
+      </div>
+      <div class="side-foot">Static demo — forms don't submit anywhere yet.</div>
+    </aside>
+    <main class="auth-main">
+      <div class="auth-card">
+        <h1>Create account</h1>
+        <p class="auth-sub">Community admin registration — pending approval.</p>
+        <div class="notice">Residents don't register here. Your admin adds you, and you get a set-password link by email (valid 24 hrs).</div>
+        <form action="#" method="post" onsubmit="return false;">
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Your full name</label>
+              <input id="name" name="name" type="text" placeholder="Priya Sharma" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="community">Community / society name</label>
+            <input id="community" name="community" type="text" placeholder="Greenview Heights, Pune" required />
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="admin@greenviewheights.in" autocomplete="email" required />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" placeholder="Min. 8 characters" autocomplete="new-password" required />
+            </div>
+            <div class="field">
+              <label for="confirm">Confirm password</label>
+              <input id="confirm" name="confirm" type="password" placeholder="Repeat password" autocomplete="new-password" required />
+            </div>
+          </div>
+          <button class="btn btn-clay btn-block" type="submit">Register community</button>
+        </form>
+        <p class="auth-switch">Already registered? <a class="link-quiet" href="login.html">Log in</a> &middot; <a class="link-quiet" href="landing.html">Back home</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

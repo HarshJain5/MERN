@@ -1,0 +1,52 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+
+.card-container{
+    width: 250px;
+    height: 350px;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.image{
+    width: inherit;
+    height: 60%;
+    /* border: 2px solid green; */
+}
+
+.colors{
+    width: inherit;
+    height: 7%;
+    /* border: 2px solid black; */
+}
+
+.title{
+    width: inherit;
+    font-size: 18px;
+    font-weight: 500;
+    height: 10%;
+}
+
+.discount{
+    width: inherit;
+    font-size: 14px;
+    color: red;
+    height: 5%;
+}
+
+.image img{
+    width: 100%;
+    height: 100%;
+}
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 250px);
+    gap: 20px;
+    justify-content: start;
+}

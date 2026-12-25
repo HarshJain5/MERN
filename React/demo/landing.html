@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConnectNest — Smart Community Management</title>
+  <meta name="description" content="ConnectNest helps residential communities manage residents, bills, complaints and announcements in one place." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="landing.html" aria-label="ConnectNest home">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="8" fill="#17342b"/>
+          <path d="M9 17.5 16 11l7 6.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M11.5 16.5v6h9v-6" stroke="#e8a06f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">ConnectNest</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#features">Features</a>
+        <a href="#roles">Roles</a>
+        <a href="#how">How it works</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="link-quiet" href="login.html">Log in</a>
+        <a class="btn btn-solid" href="signup.html">Register community</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Run your whole community from one desk.</h1>
+          <p class="hero-sub">ConnectNest brings residents, maintenance bills, complaints and announcements together — so admins stop chasing spreadsheets and residents stop chasing the office.</p>
+          <div class="hero-actions">
+            <a class="btn btn-clay" href="signup.html">Register your community</a>
+            <a class="link-quiet" href="login.html">I already have an account &rarr;</a>
+          </div>
+          <div class="hero-proof">
+            <div><strong>3 roles</strong><span>Super admin, admin, resident</span></div>
+            <div><strong>24 hrs</strong><span>Resident invite validity</span></div>
+            <div><strong>2 days</strong><span>Automatic bill reminders</span></div>
+          </div>
+        </div>
+        <div class="mock" aria-label="Product preview">
+          <div class="mock-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mock-title">Greenview Heights — Admin dashboard</span></div>
+          <div class="mock-body">
+            <div class="mock-stats">
+              <div class="mock-stat"><b>248</b><span>Residents</span></div>
+              <div class="mock-stat light"><b>31</b><span>Bills due</span></div>
+              <div class="mock-stat light"><b>6</b><span>Open complaints</span></div>
+            </div>
+            <div class="mock-row">
+              <div><div class="t">Maintenance — March</div><div class="s">Flat B-1204 &middot; due in 2 days</div></div>
+              <span class="pill pill-due">Due</span>
+            </div>
+            <div class="mock-row">
+              <div><div class="t">Lift not working, Tower C</div><div class="s">Grouped with 3 similar reports</div></div>
+              <span class="pill pill-open">Open</span>
+            </div>
+            <div class="mock-row">
+              <div><div class="t">Maintenance — February</div><div class="s">Flat A-0802 &middot; paid via Razorpay</div></div>
+              <span class="pill pill-paid">Paid</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Everything a housing society juggles, in one place</h2>
+          <p>Four workflows cover the daily life of a community — no spreadsheets, no notice-board photos lost in chat groups.</p>
+        </div>
+        <div class="feature-list">
+          <div class="feature">
+            <span class="feature-num">01</span>
+            <div><h3>Residents &amp; family profiles</h3><p>Admins add residents by flat; each household manages its own profile and family members from the resident dashboard.</p></div>
+          </div>
+          <div class="feature">
+            <span class="feature-num">02</span>
+            <div><h3>Maintenance bills &amp; Razorpay payments</h3><p>Create bills per flat, send automatic SMS reminders 2 days before due, and mark bills paid only after verified payment.</p></div>
+          </div>
+          <div class="feature">
+            <span class="feature-num">03</span>
+            <div><h3>Complaints that group themselves</h3><p>Similar reports in the same community are detected and grouped under the original, so one lift outage is one ticket, not twelve.</p></div>
+          </div>
+          <div class="feature">
+            <span class="feature-num">04</span>
+            <div><h3>Announcements &amp; notices</h3><p>Publish water-cut notices, AGM invites and festival updates once — every resident sees them on login.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="roles">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Three roles, three doors</h2>
+          <p>Everyone signs in through the door built for them. Pick yours to see the matching login.</p>
+        </div>
+        <div class="role-rows">
+          <div class="role-row">
+            <h3>Admin</h3>
+            <p>Manages one community: adds residents, raises bills, resolves complaints and posts announcements. Signs in with email, password and community code.</p>
+            <a class="tag" href="login.html">Admin login &rarr;</a>
+          </div>
+          <div class="role-row">
+            <h3>Resident</h3>
+            <p>Pays maintenance online, files complaints, reads announcements and keeps the family profile current.</p>
+            <a class="tag" href="login.html">Resident login &rarr;</a>
+          </div>
+          <div class="role-row">
+            <h3>Super admin</h3>
+            <p>The platform owner. Reviews community registrations and approves or rejects new admins.</p>
+            <a class="tag" href="login.html">Super admin login &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>From signup to first payment in three steps</h2>
+          <p>The exact onboarding flow the real app follows — mirrored here so the demo feels true.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-dot">1</span>
+            <div><h3>Verify email, register your community</h3><p>Create an admin account with your society details. Your registration waits in a pending queue until approved.</p></div>
+          </div>
+          <div class="step">
+            <span class="step-dot">2</span>
+            <div><h3>Super admin approves, you add residents</h3><p>Once approved, sign in with your community code and add residents flat by flat. Each one gets a set-password link by email and an SMS.</p></div>
+          </div>
+          <div class="step">
+            <span class="step-dot">3</span>
+            <div><h3>Raise bills, residents pay online</h3><p>Publish maintenance bills, reminders go out automatically, and residents pay through Razorpay checkout with server-side verification.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="band">
+          <div>
+            <h2>Bring your society online this week.</h2>
+            <p>Register your community now — approval usually takes under a day, and adding your first residents takes minutes.</p>
+          </div>
+          <a class="btn btn-clay" href="signup.html">Start registration</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>ConnectNest — Smart Community Management (static demo)</span>
+      <nav><a href="landing.html">Home</a><a href="login.html">Log in</a><a href="signup.html">Sign up</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
